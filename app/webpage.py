@@ -1352,7 +1352,7 @@ html[data-theme="light"] .tpick-mask{background:rgba(30,34,56,.34)}
                 <th style="width:100px">放行端口</th>
                 <th style="width:120px">允许来源</th>
                 <th style="width:120px">当前状态</th>
-                <th style="width:170px"></th>
+                <th style="width:200px"></th>
               </tr></thead>
               <tbody id="ruleRows"></tbody>
             </table>
@@ -1367,9 +1367,9 @@ html[data-theme="light"] .tpick-mask{background:rgba(30,34,56,.34)}
               <thead><tr>
                 <th style="width:18%">服务名称</th>
                 <th style="width:20%">CIDR/Remote IP</th>
-                <th style="width:33%">本地 IP</th>
+                <th style="width:31%">本地 IP</th>
                 <th style="width:10%">通信端口</th>
-                <th style="width:19%">操作</th>
+                <th style="width:21%">操作</th>
               </tr></thead>
               <tbody id="entRows"></tbody>
             </table>
@@ -1433,7 +1433,7 @@ html[data-theme="light"] .tpick-mask{background:rgba(30,34,56,.34)}
                 <th style="width:110px">下次</th>
                 <th style="width:190px">上次结果</th>
                 <th style="width:56px">启用</th>
-                <th style="width:196px"></th>
+                <th style="width:292px"></th>
               </tr></thead>
               <tbody id="taskRows"></tbody>
             </table>
