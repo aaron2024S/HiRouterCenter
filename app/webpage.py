@@ -1432,7 +1432,7 @@ html[data-theme="light"] .tpick-mask{background:rgba(30,34,56,.34)}
                 <th style="width:200px">执行时间</th>
                 <th style="width:110px">下次</th>
                 <th style="width:190px">上次结果</th>
-                <th style="width:56px">启用</th>
+                <th style="width:80px">启用</th>
                 <th style="width:292px"></th>
               </tr></thead>
               <tbody id="taskRows"></tbody>
